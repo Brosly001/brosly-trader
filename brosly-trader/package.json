@@ -1,0 +1,26 @@
+{
+  "name": "brosly-trader",
+  "version": "1.0.0",
+  "description": "Brosly Media Bitcoin/Altcoin Trading Bot",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "trading",
+    "bot",
+    "crypto",
+    "bybit",
+    "ccxt"
+  ],
+  "author": "Brosly Media",
+  "license": "ISC",
+  "dependencies": {
+    "ccxt": "^3.1.60",
+    "dotenv": "^17.2.3",
+    "node-fetch": "^3.3.2",
+    "technicalindicators": "^3.1.0",
+    "telegraf": "^4.16.3"
+  }
+}
